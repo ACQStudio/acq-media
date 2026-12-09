@@ -758,6 +758,18 @@
       "ai_articles": 25,
       "edition_articles": 25,
       "evidence": "https://github.com/ACQStudio/acq-media/actions/runs/48072120256"
+    },
+    "2026-12-09": {
+      "requests": 0,
+      "ai_completed": false,
+      "reservations": {
+        "48335379126-1": {
+          "slots": 1,
+          "used": 0,
+          "state": "reserved",
+          "reserved_at": "2026-12-09T15:22:31.253154+00:00"
+        }
+      }
     }
   }
 }
