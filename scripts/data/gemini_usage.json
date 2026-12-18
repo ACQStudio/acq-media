@@ -911,14 +911,15 @@
       "evidence": "https://github.com/ACQStudio/acq-media/actions/runs/50013441104"
     },
     "2026-12-18": {
-      "requests": 0,
+      "requests": 1,
       "ai_completed": false,
       "reservations": {
         "50258999994-1": {
           "slots": 1,
-          "used": 0,
-          "state": "reserved",
-          "reserved_at": "2026-12-18T08:41:15.272960+00:00"
+          "used": 1,
+          "state": "finished",
+          "reserved_at": "2026-12-18T08:41:15.272960+00:00",
+          "finished_at": "2026-12-18T08:41:43.184395+00:00"
         }
       }
     }
