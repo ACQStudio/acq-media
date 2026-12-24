@@ -1026,7 +1026,7 @@
       "evidence": "https://github.com/ACQStudio/acq-media/actions/runs/51292585156"
     },
     "2026-12-24": {
-      "requests": 1,
+      "requests": 2,
       "ai_completed": false,
       "reservations": {
         "51553022194-1": {
@@ -1038,9 +1038,10 @@
         },
         "51577123191-1": {
           "slots": 1,
-          "used": 0,
-          "state": "reserved",
-          "reserved_at": "2026-12-24T11:39:07.581130+00:00"
+          "used": 1,
+          "state": "finished",
+          "reserved_at": "2026-12-24T11:39:07.581130+00:00",
+          "finished_at": "2026-12-24T11:39:21.933129+00:00"
         }
       }
     }
