@@ -1044,6 +1044,18 @@
           "finished_at": "2026-12-24T11:39:21.933129+00:00"
         }
       }
+    },
+    "2026-12-25": {
+      "requests": 0,
+      "ai_completed": false,
+      "reservations": {
+        "51762478248-1": {
+          "slots": 1,
+          "used": 0,
+          "state": "reserved",
+          "reserved_at": "2026-12-25T09:24:11.310699+00:00"
+        }
+      }
     }
   }
 }
