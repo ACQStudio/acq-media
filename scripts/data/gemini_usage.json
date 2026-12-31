@@ -1167,8 +1167,8 @@
       }
     },
     "2026-12-31": {
-      "requests": 1,
-      "ai_completed": false,
+      "requests": 2,
+      "ai_completed": true,
       "reservations": {
         "52942246569-1": {
           "slots": 1,
@@ -1179,11 +1179,16 @@
         },
         "52964399710-1": {
           "slots": 1,
-          "used": 0,
-          "state": "reserved",
-          "reserved_at": "2026-12-31T12:26:46.292385+00:00"
+          "used": 1,
+          "state": "finished",
+          "reserved_at": "2026-12-31T12:26:46.292385+00:00",
+          "finished_at": "2026-12-31T12:27:23.786683+00:00"
         }
-      }
+      },
+      "successful_run_id": "52964399710",
+      "ai_articles": 23,
+      "edition_articles": 23,
+      "evidence": "https://github.com/ACQStudio/acq-media/actions/runs/52964399710"
     }
   }
 }
