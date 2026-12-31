@@ -1167,14 +1167,15 @@
       }
     },
     "2026-12-31": {
-      "requests": 0,
+      "requests": 1,
       "ai_completed": false,
       "reservations": {
         "52942246569-1": {
           "slots": 1,
-          "used": 0,
-          "state": "reserved",
-          "reserved_at": "2026-12-31T09:46:31.681414+00:00"
+          "used": 1,
+          "state": "finished",
+          "reserved_at": "2026-12-31T09:46:31.681414+00:00",
+          "finished_at": "2026-12-31T09:46:45.076751+00:00"
         }
       }
     }
